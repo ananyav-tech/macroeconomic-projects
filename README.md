@@ -26,3 +26,24 @@ An interactive financial modeling tool designed to calculate monthly Equated Mon
 * **Math & Statistics:** NumPy
 * **Data Visualization:** Pygal (SVG chart generation)
 * **Data Export:** CSV module
+
+ How to Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/ananyav-tech/macroeconomic-projects.git](https://github.com/ananyav-tech/macroeconomic-projects.git)
+Install required dependencies:
+
+Bash
+pip install numpy pygal
+Run the applications:
+
+For the Inflation Analysis Tool:
+
+Bash
+python "Inflation Project.py"
+For the EMI Calculator:
+
+Bash
+python "EMI Calculator.py"
+Created by Ananya Visakh as part of independent student research and technical project development.
